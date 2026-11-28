@@ -71,7 +71,7 @@ export function people() {
   </div>
   <section class="panel">
     <h3>Where people live</h3>
-    <p>Java's five provinces hold 156.9 million people — 55.7% of the country. The most populous province, West Java (50.35 million), has more people than Spain. <a class="link-btn" href="#/regions">See all provinces →</a></p>
+    <p>Java's six provinces hold 156.9 million people — 55.7% of the country. The most populous province, West Java (50.35 million), has more people than Spain. <a class="link-btn" href="#/regions">See all provinces →</a></p>
     ${srcLine("BPS, 2024.")}
   </section>`;
 }
@@ -133,7 +133,7 @@ export function regions(query = "", sort = "population") {
   return `
   <section class="hero">
     <h2>Provinces</h2>
-    <p class="lede">Indonesia has 38 provinces. These eight hold 187.3 million people — 66.5% of the country. Five of the six largest are on Java, an island that covers about 7% of the land.</p>
+    <p class="lede">Indonesia has 38 provinces. These eight hold 187.6 million people — 66.6% of the country. Five of the six largest are on Java, an island that covers about 7% of the land.</p>
     <div class="filter-row">
       <label>Search <input id="province-search" type="search" value="${query.replaceAll('"', "&quot;")}" placeholder="Province or island, e.g. Java"></label>
       <label>Sort by <select id="province-sort">
@@ -202,7 +202,7 @@ export function compare() {
       </tbody>
     </table>
     ${srcLine("World Bank WDI, 2024. Population: BPS for Indonesia, WDI for the rest. Growth: real GDP growth, 2024.")}
-    <p class="hint">Income per person is not the whole story: on a purchasing-power basis Indonesia's GDP per capita is about $17,700 (World Bank, 2024), because prices are lower than in Singapore or Malaysia.</p>
+    <p class="hint">Income per person is not the whole story: on a purchasing-power basis Indonesia's GDP per capita is about $16,500 (World Bank, 2024), because prices are lower than in Singapore or Malaysia.</p>
   </section>`;
 }
 
@@ -229,6 +229,7 @@ export function sourcesPage() {
       <li><strong>Unemployment</strong> is the open unemployment rate from the August National Labour Force Survey (Sakernas): people without work who are looking for it. It does not count underemployment.</li>
       <li><strong>Poverty</strong> is the national poverty line: 8.57% in September 2024. The World Bank's $6.85-a-day line for upper-middle-income countries puts about 60% of Indonesians below it — a different line, not a different country.</li>
       <li><strong>Provinces</strong> are the 38 first-level divisions; populations are BPS 2024 mid-year estimates.</li>
+      <li><strong>GDP (PPP)</strong> is shown in constant 2021 international dollars ($4.10 trillion, World Bank WDI / CIA, 2024). In current international dollars the 2024 total is about $4.66 trillion — that is the basis for the per-capita PPP figure of about $16,500 on the comparison page.</li>
     </ul>
     <p class="hint">Indonesia in Numbers is an independent statistics site. It is not affiliated with BPS, the World Bank or any government.</p>
   </section>`;

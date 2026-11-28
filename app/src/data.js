@@ -28,8 +28,8 @@ export const HEADLINES = [
 
 // Population, millions, 2020–2024 (BPS).
 export const POPULATION_SERIES = [
-  { year: 2020, value: 269.9 },
-  { year: 2021, value: 272.8 },
+  { year: 2020, value: 269.6 },
+  { year: 2021, value: 272.7 },
   { year: 2022, value: 275.7 },
   { year: 2023, value: 278.7 },
   { year: 2024, value: 281.6 },
@@ -105,23 +105,23 @@ export const EXPENDITURE = [
 // Largest provinces by population, millions, 2024 (BPS).
 export const PROVINCES = [
   { name: "West Java", population: 50.35, share: 17.9, island: "Java" },
-  { name: "East Java", population: 41.81, share: 14.9, island: "Java" },
+  { name: "East Java", population: 41.81, share: 14.8, island: "Java" },
   { name: "Central Java", population: 37.89, share: 13.5, island: "Java" },
   { name: "North Sumatra", population: 15.59, share: 5.5, island: "Sumatra" },
-  { name: "Banten", population: 11.83, share: 4.2, island: "Java" },
-  { name: "Jakarta", population: 11.14, share: 4.0, island: "Java" },
-  { name: "South Sulawesi", population: 9.47, share: 3.4, island: "Sulawesi" },
-  { name: "Lampung", population: 9.25, share: 3.3, island: "Sumatra" },
+  { name: "Banten", population: 12.43, share: 4.4, island: "Java" },
+  { name: "Jakarta", population: 10.68, share: 3.8, island: "Java" },
+  { name: "South Sulawesi", population: 9.46, share: 3.4, island: "Sulawesi" },
+  { name: "Lampung", population: 9.42, share: 3.3, island: "Sumatra" },
 ];
 
 // Southeast Asian neighbours, 2024 (World Bank WDI).
 export const NEIGHBOURS = [
-  { name: "Singapore", population: 5.9, gdpPerCapita: 94897, growth: 4.4 },
-  { name: "Malaysia", population: 34.1, gdpPerCapita: 11874, growth: 5.1 },
+  { name: "Singapore", population: 6.0, gdpPerCapita: 94897, growth: 4.4 },
+  { name: "Malaysia", population: 35.6, gdpPerCapita: 11874, growth: 5.1 },
   { name: "Thailand", population: 71.7, gdpPerCapita: 7387, growth: 2.5 },
   { name: "Indonesia", population: 281.6, gdpPerCapita: 4925, growth: 5.0 },
   { name: "Vietnam", population: 101.0, gdpPerCapita: 4717, growth: 7.1 },
-  { name: "Philippines", population: 114.9, gdpPerCapita: 3985, growth: 5.6 },
+  { name: "Philippines", population: 115.8, gdpPerCapita: 3985, growth: 5.7 },
 ];
 
 export const SOURCES = [
@@ -137,6 +137,6 @@ export const OTHER_FACTS = [
   { label: "Urban population", value: "58.8%", source: "World Bank WDI, 2024" },
   { label: "Population density", value: "149 people per km²", source: "World Bank WDI, 2023" },
   { label: "Foreign direct investment", value: "$24.2 billion", source: "World Bank WDI, 2024" },
-  { label: "Government debt", value: "38.7% of GDP", source: "IMF / World Bank, 2024" },
-  { label: "GDP (PPP)", value: "$4.10 trillion", source: "World Bank / CIA, 2024" },
+  { label: "Government debt", value: "40.2% of GDP", source: "IMF WEO, 2024" },
+  { label: "GDP (PPP)", value: "$4.10 trillion", source: "World Bank WDI (constant 2021 intl$) / CIA, 2024" },
 ];
